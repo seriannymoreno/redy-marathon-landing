@@ -1,0 +1,378 @@
+body{
+    background-image: url("https://static.runnea.com/images/202212/portada-mediasmaratones2023-1200x572x80xX.jpg?1");
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+  
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    margin-left: 300px;
+}
+.navbar-left p {
+    margin-right: 10px;
+    font-weight: bold;
+}
+  
+.navbar-right {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.navbar-right li {
+    margin-left: 20px;
+}
+.navbar-right a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+  
+.navbar-right a:hover {
+    text-decoration: underline;
+}
+.rayado{
+    color: #fff;
+    text-decoration: underline;
+}
+.marke{
+    font-size: 2rem;
+    font-weight:bold;
+    color:rgb(0, 0, 128);
+}
+  
+.marke2{
+    position: relative;
+    left: -25px; 
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    z-index: 1;
+}
+.marke3{
+    color: #000000;
+    font-size: 1rem;
+    margin: 0;
+    background-color: yellow;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 700%, 0% 100%);
+     
+}
+
+.forma{
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+    padding: 5px;
+    background:rgb(0, 0, 128);
+    clip-path: polygon(0 0, 60% 0, 80% 100%, 20% 100%)
+}
+.forma a{
+    color: #ffffff;
+}
+.contenedor1{
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    overflow: hidden;
+}
+  
+.background-color{
+    position: absolute;
+    top: 100px;
+    right: 550px;
+    bottom:200px;
+    left: 0;
+    background-color: #000;
+    clip-path: polygon(0% 0%, 90% 0%, 75% 700%, 0% 100%);
+}
+  
+.contenedor2{
+    margin-left:300px;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+}
+.palabra{
+    padding-left: 20px;
+    font-size: 8rem;
+    font-weight:200px;
+    color:navy;
+  }
+  
+.palabra2{
+    position: relative;
+    left: -52px; 
+    font-size: 5rem;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    z-index: 1;
+}
+.date{
+    margin-top: 250px;
+    margin-right: 100px;
+    z-index: 2;
+}
+.palabra3{
+    color:rgb(0, 0, 128);
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.palabra4{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    font-weight: bold;
+}
+.contenedor3 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+}
+  
+.video {
+    flex: 1;
+    text-align: right;
+}
+  
+.video iframe{
+    width: 660px;
+    height: 315px;
+    margin-right: 100px;
+    clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+.palabra5{
+    padding-left: 100px;
+    font-size: 5rem;
+    font-weight:bold;
+    color:navy;
+}
+.palabra6{
+    position: relative;
+    left: -50px;
+    font-size: 5rem;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    z-index: 1;
+    
+}
+.alinear_grup p{
+    display: inline-block;
+    padding: 5px;
+    padding-left: 100px;
+    padding-top: 20px;
+}
+.numero{
+    font-size: 50px;
+    font-weight:bold;
+    color:rgb(0, 0, 0);
+}
+.palabr{
+    position: relative;
+    left: -10px; 
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(0, 0, 128);
+    z-index: 1;
+}
+.text {
+    flex: 1;
+    padding-left: 20px;
+}
+  
+.text p {
+    margin: 0;
+}
+
+.parrafo{
+    max-width: 450px;
+    margin-bottom: 100px;
+    color: grey;
+    padding-left: 100px;
+}
+.contenedor-img {
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.contenedor-img img {
+    display: block;
+    width: 100%;
+    height: 500px;
+}
+
+.contenedor4 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.color-block {
+    margin-top: 50px;
+    margin-right: 800px;
+    height: 100px;
+    background-color: #000000;
+    padding: 20px;
+    text-align: center;
+    clip-path: polygon(0% 0%, 90% 0%, 75% 700%, 0% 100%);
+}
+.palabra7{
+    padding-left: 20px;
+    font-size: 4rem;
+    font-weight:bold;
+    color:rgb(255, 255, 255);
+  }
+  
+.palabra8{
+    position: relative;
+    left: -30px; 
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgb(0, 0, 128);
+    padding: 10px 20px;
+    z-index: 1;
+}
+.background{
+    background-color: #fff;
+    width: 100%;
+    height: 400px;
+}
+.padding{
+    padding-top: 40px;
+    padding-left:100px;
+
+}
+.contendor-icon {
+    display: flex;
+    gap: 50px; 
+    margin-top: 60px;
+
+}
+.icon {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.icon i {
+    margin-right: 10px; 
+}
+
+.footer {
+    background-color: #000;
+    color: white;
+}
+.contendor-icon2 {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(22, 21, 21);
+    display: flex;
+    gap: 50px;
+
+}
+.icon2 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 50px;
+}
+.icon2 span{
+    text-decoration: underline;
+}
+.icon2 i{
+    color: rgb(0, 0, 128);
+    margin-right: 20px;
+    margin-left: 100px;
+}
+.style-list{
+        list-style-type: none;
+        padding: 0;
+
+}
+.style-list li {
+    position: relative;
+    padding-left: 25px; 
+    margin-bottom: 10px;
+}
+.style-list li:before {
+    content: '\2192'; 
+    position: absolute;
+    left: 0;
+    color: rgb(0, 0, 128);
+    font-size: 20px;
+}
+  
+.columns {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+}
+  
+.column {
+    flex: 1;
+    margin-left: 30px;
+}
+.icon-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.icon-list li {
+    padding-left: 10px; 
+    margin-bottom: 10px;
+}
+
+.icon-list li i {
+    font-size: 20px;
+    color: rgb(0, 0, 128);
+    margin-right: 10px; 
+}
+.grey{
+    margin: 0%;
+    color: #3a3a3a;
+    padding-left: 20px;
+}
+
+
+
+  
+  
+  
+  
+  
+  
+
+
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+
